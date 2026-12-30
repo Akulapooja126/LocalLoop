@@ -1,0 +1,6 @@
+{
+  "name": "LocalLoop",
+  "description": "AI-Powered Hyperlocal Multi-Category Marketplace connecting customers with nearby local sellers, artisans, and neighborhood businesses.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
